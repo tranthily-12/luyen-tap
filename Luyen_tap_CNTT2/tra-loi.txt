@@ -18,7 +18,7 @@ Câu 2:
   <input type="checkbox" name="tang" value="1">
   <button>Tìm</button>
 </form>
-- Đường dẫn truy vấn khi bấm Tìm là: font-family: /tim?q=anh+pho&buoi=sang
+- Đường dẫn truy vấn khi bấm Tìm là:/tim?q=anh+pho&buoi=sang
 Câu 3:
 - Chữ A có màu teal vì css đang sử dụng thuộc tính .note(chọn class="note") và A đang có class="note".
 - Chữ B có màu purple vì css đang chỉ đích  đến thẻ <p></p>. 

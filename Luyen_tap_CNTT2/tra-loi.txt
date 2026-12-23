@@ -1,0 +1,25 @@
+Họ tên:Trần Thị Lý
+Mã sinh viên: B26DTCN095
+Lớp: HN-KS26-CNTT2
+Mã đề A
+
+Câu 1: Vì sao trang có chữ nhưng mất màu? Viết lại dòng trên. Nếu chỉ sửa màu trong Elements rồi tải lại, màu
+có còn không? Muốn lưu lâu dài, em sửa ở đâu?
+- Trang có chữ nhưng mất màu vì link liên kết đến css chưa đúng
+- <link rel="stylesheet" href="css/style.css>
+- Nếu chỉ sửa màu trong Elements rồi tải lại, màu không còn.
+- Muốn lưu lâu dài, em sửa ở trong file style.css
+
+Câu 2: 
+<form action="/tim" method="get">
+  <label for="q">Từ khóa</label>
+  <input id="q" value="anh pho">
+  <input type="radio" name="buoi" value="sang" checked>
+  <input type="checkbox" name="tang" value="1">
+  <button>Tìm</button>
+</form>
+- Đường dẫn truy vấn khi bấm Tìm là: font-family: /tim?q=anh+pho&buoi=sang
+Câu 3:
+- Chữ A có màu teal vì css đang sử dụng thuộc tính .note(chọn class="note") và A đang có class="note".
+- Chữ B có màu purple vì css đang chỉ đích  đến thẻ <p></p>. 
+- .note { color: navy; } 
